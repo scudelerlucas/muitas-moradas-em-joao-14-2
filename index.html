@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auditoria das muitas moradas</title>
+<meta name="claude:search" content="Auditoria adversarial em três rodadas da leitura pluralista de João 14:2, a frase de Jesus sobre as muitas moradas na casa do Pai. Documento de leitura em português, com tabelas de veredito, textos bíblicos a favor e contra, história da interpretação e comparação entre cânones. Estudo bíblico, teologia das religiões, exegese.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* Layout: uma coluna de leitura de 46rem, tabelas com rolagem própria, veredito no topo. Tema claro único, por escolha. */
+:root{
+  color-scheme: light;
+  --paper:#f6f7f9;
+  --surface:#ffffff;
+  --ink:#141a26;
+  --muted:#586174;
+  --rule:#d9dde5;
+  --accent:#2b3f8f;
+  --accent-soft:#e8ecf8;
+  --ok:#17693f; --ok-bg:#e2f3e9;
+  --warn:#8a5a00; --warn-bg:#fbefd2;
+  --bad:#a3241f; --bad-bg:#fbe3e1;
+  --display:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1rem;line-height:1.6}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem;display:flex;flex-direction:column;gap:2.5rem}
+header{display:flex;flex-direction:column;gap:.75rem}
+.kicker{font-family:var(--mono);font-size:.8rem;color:var(--muted);letter-spacing:.02em}
+h1{font-family:var(--display);font-weight:500;font-size:2.1rem;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-weight:500;font-size:1.45rem;line-height:1.25;margin:0;text-wrap:balance}
+h3{font-size:1rem;font-weight:600;margin:0}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.lede{font-size:1.08rem;color:var(--ink)}
+.quote{font-family:var(--display);font-style:italic;font-size:1.1rem;border-left:3px solid var(--accent);padding:.25rem 0 .25rem 1rem;color:var(--ink)}
+.quote small{display:block;font-family:var(--mono);font-style:normal;font-size:.78rem;color:var(--muted);margin-top:.35rem}
+.ref{font-family:var(--mono);font-size:.86em;white-space:nowrap;color:var(--accent)}
+.gr{font-style:italic}
+ul,ol{margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:.5rem}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.75rem}
+.verdict{border-left:5px solid var(--bad)}
+.round{font-family:var(--mono);font-size:.78rem;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.15rem .7rem;align-self:flex-start}
+.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--rule);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--rule)}
+tr:last-child td{border-bottom:0}
+th{font-weight:600;font-size:.8rem;color:var(--muted);background:var(--paper)}
+.pill{display:inline-block;font-size:.78rem;font-weight:600;border-radius:999px;padding:.1rem .6rem;white-space:nowrap}
+.ok{color:var(--ok);background:var(--ok-bg)}
+.warn{color:var(--warn);background:var(--warn-bg)}
+.bad{color:var(--bad);background:var(--bad-bg)}
+.qa{display:flex;flex-direction:column;gap:.9rem;counter-reset:q}
+.qa > div{display:flex;flex-direction:column;gap:.3rem;padding-left:2.2rem;position:relative}
+.qa > div::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:.1rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent);color:#fff;font-family:var(--mono);font-size:.78rem;display:flex;align-items:center;justify-content:center}
+.qa b{font-weight:600}
+.final{font-family:var(--display);font-size:1.2rem;line-height:1.4;background:var(--accent-soft);border-radius:10px;padding:1.1rem 1.2rem}
+footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:1rem}
+@media (max-width:420px){h1{font-size:1.7rem}main{padding-top:1.5rem}}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <span class="kicker">Auditoria adversarial · 3 rodadas · João 14:2</span>
+  <h1>As muitas moradas provam múltiplos céus e muitos caminhos?</h1>
+  <p class="quote">Na casa de meu Pai há muitas moradas. Se assim não fosse, eu vo-lo teria dito. Vou preparar-vos lugar.<small>João 14:2</small></p>
+  <p class="lede">A tese auditada: essa frase abre a possibilidade de múltiplos céus e de caminhos corretos até Deus, baseados nas crenças divergentes de cada pessoa.</p>
+</header>
+
+<section>
+  <h2>✅ Síntese</h2>
+  <div class="card verdict">
+    <p><strong>A tese inteira não passa. Duas das cinco peças dela passam, e saem da auditoria mais fortes do que entraram.</strong></p>
+    <p>O que cai é o miolo: que a crença de cada um, seja qual for, é um caminho correto, e que João 14:2 diz isso. O que fica de pé é mais interessante do que a tese original: a casa tem graus e regiões, e Deus age entre povos que não o conhecem pelo nome.</p>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Peça da tese</th><th>Antes do estresse</th><th>Depois das 3 rodadas</th></tr></thead>
+      <tbody>
+        <tr><td>1. A casa tem muitos lugares, graus ou regiões</td><td><span class="pill ok">Defensável</span></td><td><span class="pill ok">Sólida</span> Leitura mais antiga registrada</td></tr>
+        <tr><td>2. Deus age e acolhe fora do povo que o conhece</td><td><span class="pill warn">Disputada</span></td><td><span class="pill ok">Forte</span> Base em Lei, Profetas, Evangelhos e Apocalipse</td></tr>
+        <tr><td>3. Existem vários céus distintos, um por tradição</td><td><span class="pill bad">Contradiz</span></td><td><span class="pill warn">Depende do cânon</span> Fora da Bíblia de 66 ou 73 livros</td></tr>
+        <tr><td>4. Cada crença divergente é, em si, um caminho correto</td><td><span class="pill bad">Contradiz</span></td><td><span class="pill bad">Cai</span> Pelo cânon e pela lógica</td></tr>
+        <tr><td>5. João 14:2 é o texto que prova tudo isso</td><td><span class="pill bad">Contradiz</span></td><td><span class="pill bad">Cai</span> O versículo responde outra pergunta</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <span class="round">Rodada 1 · ataque à tese</span>
+  <h2>O que o versículo diz, palavra por palavra</h2>
+  <ul>
+    <li><strong>Uma casa.</strong> "Casa de meu Pai" aparece antes em <span class="ref">Jo 2:16</span>, e ali é o templo. Em <span class="ref">Jo 8:35</span>, o escravo não permanece na casa para sempre, o filho permanece. A imagem é de família e de pertença.</li>
+    <li><strong><span class="gr">Monaí</span> (μοναί).</strong> Vem de <span class="gr">ménō</span>, permanecer, o verbo central do discurso (<span class="ref">Jo 15:4-10</span>). No Novo Testamento a palavra só volta em <span class="ref">Jo 14:23</span>: o Pai e o Filho fazem morada em quem ama Jesus e guarda sua palavra.</li>
+    <li><strong>Para quem.</strong> Onze discípulos aflitos, logo após o anúncio da partida e da negação de Pedro (<span class="ref">Jo 13:33-38</span>). A frase responde "há lugar para nós?", e a resposta é sim.</li>
+    <li><strong>O caminho vem a seguir.</strong> Tomé pergunta pelo caminho em <span class="ref">14:5</span>. A resposta em <span class="ref">14:6</span> é uma pessoa: "ninguém vem ao Pai senão por mim".</li>
+    <li><strong>O pano de fundo judaico.</strong> <span class="ref">1 Enoque 39:4-5</span> fala das moradas dos justos, e <span class="ref">2 Enoque 61:2</span> de muitas moradas preparadas, boas para os bons e más para os maus. A imagem era conhecida, e nela as moradas se distinguem por conduta, sem relação com credos.</li>
+  </ul>
+  <h3>O resto do cânon contra o miolo da tese</h3>
+  <p><span class="ref">At 4:12</span> · <span class="ref">1Tm 2:5</span> · <span class="ref">Jo 10:7-9</span> · <span class="ref">Jo 3:36</span> · <span class="ref">1Jo 5:12</span> · <span class="ref">Mt 7:13-14</span> · <span class="ref">Gl 1:8</span> · <span class="ref">Is 45:21-22</span> · <span class="ref">Êx 20:3</span> · <span class="ref">1Co 10:20</span> · <span class="ref">1Ts 1:9</span></p>
+</section>
+
+<section>
+  <span class="round">Rodada 2 · ataque à refutação</span>
+  <h2>A melhor defesa que o cânon oferece à tese</h2>
+  <p>Aqui o alvo sou eu. Estes são os textos mais fortes a favor, com a réplica e quem leva o ponto.</p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Texto</th><th>O que dá à tese</th><th>Réplica</th><th>Saldo</th></tr></thead>
+      <tbody>
+        <tr><td><span class="ref">Dt 4:19</span> <span class="ref">Dt 32:8-9</span></td><td>Deus repartiu os astros e os "filhos de Deus" entre as nações</td><td>O mesmo texto proíbe esse culto a Israel e nunca o chama de caminho até Deus</td><td><span class="pill warn">Meio ponto</span></td></tr>
+        <tr><td><span class="ref">Am 9:7</span></td><td>Filisteus e arameus também tiveram seus êxodos, conduzidos por Deus</td><td>Deus age na história deles. Sobre os deuses deles, silêncio</td><td><span class="pill ok">Ponto da tese</span></td></tr>
+        <tr><td><span class="ref">2Rs 5:18-19</span></td><td>Naamã pede licença para se curvar no templo de Rimom. Eliseu: "vai em paz"</td><td>Naamã já confessou que só há Deus em Israel. É tolerância com um convertido</td><td><span class="pill warn">Meio ponto</span></td></tr>
+        <tr><td><span class="ref">Mq 4:5</span></td><td>"Todos os povos andam cada um em nome do seu deus"</td><td>Descreve o presente. O contexto (<span class="ref">4:1-2</span>) prevê as nações subindo a Sião</td><td><span class="pill bad">Ponto da réplica</span></td></tr>
+        <tr><td><span class="ref">Ml 1:11</span></td><td>Entre as nações se oferece incenso puro ao nome de Deus</td><td>Leitura disputada: presente pagão ou futuro messiânico</td><td><span class="pill warn">Meio ponto</span></td></tr>
+        <tr><td><span class="ref">At 17:23-28</span></td><td>Paulo trata o "deus desconhecido" e os poetas gregos como busca real</td><td>O mesmo discurso termina em "agora ordena que todos se arrependam" (<span class="ref">17:30-31</span>)</td><td><span class="pill bad">Ponto da réplica</span></td></tr>
+        <tr><td><span class="ref">Rm 2:14-16</span> <span class="ref">Mt 25:31-46</span></td><td>Julgamento pela conduta. Os justos nem sabiam a quem serviam</td><td>Amplia quem entra. O juiz e o critério continuam sendo um só</td><td><span class="pill ok">Ponto da tese</span></td></tr>
+        <tr><td><span class="ref">Lc 9:49-50</span></td><td>"Quem não é contra vós é por vós"</td><td>O homem agia em nome de Jesus. E há <span class="ref">Lc 11:23</span> no sentido oposto</td><td><span class="pill bad">Ponto da réplica</span></td></tr>
+        <tr><td><span class="ref">Jo 1:9</span> <span class="ref">Jo 10:16</span> <span class="ref">Jo 12:32</span></td><td>A luz ilumina todo homem, há outras ovelhas, todos serão atraídos</td><td>Um pastor, um rebanho, uma luz. Alcance universal por um único meio</td><td><span class="pill warn">Meio ponto</span></td></tr>
+        <tr><td><span class="ref">1Tm 4:10</span> <span class="ref">1Co 15:22-28</span> <span class="ref">Cl 1:20</span></td><td>Salvador de todos, Deus tudo em todos, reconciliação de todas as coisas</td><td>Sustenta universalismo cristão: todos chegam, por Cristo. Isso difere de muitos caminhos</td><td><span class="pill ok">Ponto da tese</span></td></tr>
+        <tr><td><span class="ref">Ap 21:24-26</span></td><td>As nações levam sua glória à cidade, e os portões nunca fecham</td><td>É uma cidade só, e <span class="ref">21:27</span> restringe a entrada ao livro do Cordeiro</td><td><span class="pill warn">Meio ponto</span></td></tr>
+        <tr><td><span class="ref">1Co 15:40-41</span> <span class="ref">2Co 12:2</span></td><td>Glórias diferentes como sol, lua e estrelas. Um terceiro céu</td><td>Graus e camadas dentro de uma só ordem</td><td><span class="pill ok">Ponto da tese</span> para a peça 1</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Resultado da rodada:</strong> o cânon é bem mais largo do que o exclusivismo estrito admite. Só que todos os pontos ganhos alargam <em>quem</em> Deus alcança. Nenhum deles declara os outros cultos caminhos corretos por si.</p>
+</section>
+
+<section>
+  <span class="round">Rodada 3 · ataque à síntese</span>
+  <h2>Elenchos: cinco perguntas que a tese precisa responder</h2>
+  <div class="card qa">
+    <div><b>"Caminhos para ele" inclui quem crê que não existe "ele"?</b><span>Se inclui o budismo theravada, o conteúdo da crença não importa. Se exclui, já nem todo caminho serve.</span></div>
+    <div><b>Se o conteúdo não importa, o que torna um caminho correto?</b><span>Sinceridade não basta: quem sacrificava filhos a Moloque era sincero. A tese precisa de um critério moral.</span></div>
+    <div><b>De onde vem o critério?</b><span>Se vem de uma tradição, ela julga as outras, e isso é inclusivismo. Se vem de cima de todas, a tese afirma ver o que nenhuma religião vê, e vira um novo exclusivismo.</span></div>
+    <div><b>Os múltiplos céus são todos com ele?</b><span>Se sim, o destino é um só e os "múltiplos céus" são decoração (modelo de John Hick). Se não, há fins realmente diferentes (modelo de Mark Heim), e "caminhos para ele" é falso. A tese junta dois modelos que se excluem.</span></div>
+    <div><b>Quem disse "muitas moradas"?</b><span>O mesmo que, quatro versículos depois, diz "ninguém vem ao Pai senão por mim". Quem aceita a autoridade de 14:2 herda 14:6. Quem descarta 14:6 como teologia tardia perde 14:2 pelo mesmo motivo.</span></div>
+  </div>
+  <p><strong>Resultado da rodada:</strong> mesmo fora da Bíblia, a tese só fica coerente se trocar "a crença de cada um" por um critério, e se escolher entre um destino e vários.</p>
+</section>
+
+<section>
+  <h2>Como o versículo foi lido em 1.900 anos</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Quem</th><th>Leitura das moradas</th><th>Ajuda a tese?</th></tr></thead>
+      <tbody>
+        <tr><td>Irineu, séc. II <span class="ref">Adv. Haer. 5.36</span></td><td>Três regiões para os salvos: céu, paraíso e cidade, conforme o fruto de cada um</td><td>Peça 1</td></tr>
+        <tr><td>Clemente de Alexandria <span class="ref">Strom. 6.14</span></td><td>Moradas diferentes conforme a dignidade. A filosofia preparou os gregos para Cristo</td><td>Peças 1 e 2</td></tr>
+        <tr><td>Orígenes <span class="ref">De Princ. 2.11.6</span></td><td>Estações de uma subida da alma. A Vulgata traduz <span class="gr">mansiones</span>, pousadas de estrada</td><td>Peça 1</td></tr>
+        <tr><td>Agostinho <span class="ref">Tract. Jo. 67</span></td><td>Graus de mérito dentro de uma única vida eterna</td><td>Peça 1</td></tr>
+        <tr><td>Tomás de Aquino <span class="ref">Supl. q.93</span></td><td>Graus de bem-aventurança conforme a caridade</td><td>Peça 1</td></tr>
+        <tr><td>Swedenborg, 1758</td><td>Céu feito de inúmeras sociedades. Gentios de vida boa são acolhidos</td><td>Peças 1 e 2</td></tr>
+        <tr><td>Joseph Smith, 1832 <span class="ref">D&amp;C 76</span></td><td>Três reinos de glória. Em 1844 propôs ler "muitos reinos"</td><td>Peça 3, com Escritura nova</td></tr>
+        <tr><td>Allan Kardec, 1864 <span class="ref">ESE cap. III</span></td><td>A casa é o universo. As moradas são mundos em graus de evolução</td><td>Peça 3, com revelação nova</td></tr>
+        <tr><td>Vaticano II, 1964 <span class="ref">LG 16</span></td><td>Não cita o versículo. Admite salvação de não cristãos, por Cristo</td><td>Peça 2</td></tr>
+        <tr><td>John Hick, 1989</td><td>Religiões como respostas diferentes ao mesmo Real</td><td>Peça 4, fora do cânon</td></tr>
+        <tr><td>Mark Heim, 1995 e 2001</td><td>Fins religiosos realmente distintos, todos reais</td><td>Peça 3, sem "caminhos para ele"</td></tr>
+        <tr><td>Papa Francisco, 2019 e 2024</td><td>Abu Dhabi: a diversidade de religiões é querida por Deus. Singapura: as religiões são como línguas para chegar a Deus</td><td>Peça 4. Fala pastoral, contestada, em tensão com <span class="ref">Dominus Iesus</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Em dezenove séculos, ninguém dentro do cânon bíblico leu as moradas como religiões. As duas leituras que chegam perto, a espírita e a mórmon, precisaram acrescentar Escritura ou revelação.</p>
+</section>
+
+<section>
+  <h2>O veredito muda conforme o cânon</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Cânon</th><th>Graus na casa</th><th>Vários céus</th><th>Toda crença é caminho</th></tr></thead>
+      <tbody>
+        <tr><td>Protestante, 66 livros</td><td><span class="pill ok">Passa</span></td><td><span class="pill bad">Cai</span></td><td><span class="pill bad">Cai</span></td></tr>
+        <tr><td>Católico, 73 livros e magistério</td><td><span class="pill ok">Passa</span></td><td><span class="pill bad">Cai</span></td><td><span class="pill bad">Cai</span> <span class="ref">Dominus Iesus</span></td></tr>
+        <tr><td>Etíope, com 1 Enoque</td><td><span class="pill ok">Passa</span></td><td><span class="pill warn">Camadas, sim</span></td><td><span class="pill bad">Cai</span></td></tr>
+        <tr><td>Santos dos Últimos Dias</td><td><span class="pill ok">Passa</span></td><td><span class="pill ok">Passa</span> três reinos</td><td><span class="pill bad">Cai</span> o reino mais alto exige Cristo</td></tr>
+        <tr><td>Espírita kardecista</td><td><span class="pill ok">Passa</span></td><td><span class="pill ok">Passa</span> muitos mundos</td><td><span class="pill warn">Quase</span> o critério é a caridade</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Em nenhum dos cinco cânones "a crença de cada um" basta. Até o mais generoso troca crença por conduta.</p>
+</section>
+
+<section>
+  <h2>O que minha auditoria anterior errou ou deixou raso</h2>
+  <ul>
+    <li><strong>"Quartos, não estradas" foi forte demais.</strong> Orígenes e a Vulgata leem as moradas como pousadas de um percurso. O corrigido: são paradas de uma estrada só.</li>
+    <li><strong>Subestimei os textos largos.</strong> Deixei de fora <span class="ref">Dt 4:19</span>, <span class="ref">Am 9:7</span>, Naamã e <span class="ref">Ap 21:24-26</span>, que são os melhores argumentos do outro lado.</li>
+    <li><strong>Tratei "cânon" como um só.</strong> Há pelo menos cinco, e o veredito da peça 3 muda entre eles.</li>
+    <li><strong>Não vi a contradição interna.</strong> "Múltiplos céus" e "caminhos para ele" pertencem a modelos rivais.</li>
+    <li><strong>Omiti Kardec</strong>, que é a leitura pluralista mais difundida no Brasil e usa esse versículo como título de capítulo.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🔀 Decisões que você precisa tomar</h2>
+  <ol>
+    <li><strong>Qual cânon vale?</strong> Bíblico estrito, católico com magistério, ou um cânon ampliado como o espírita. O veredito da peça 3 depende disso.</li>
+    <li><strong>Um destino ou vários?</strong> Hick ou Heim. Os dois juntos não fecham.</li>
+    <li><strong>Qual o critério?</strong> Crença sincera, conduta, ou a pessoa de Cristo agindo além da igreja visível.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>⚠ Riscos</h2>
+  <ul>
+    <li><strong>Citação seletiva.</strong> Quem usa 14:2 em público sem 14:6 perde na primeira réplica.</li>
+    <li><strong>Escorregão de categoria.</strong> Graus de glória, alcance da graça e validade das religiões são três assuntos. A tese troca um pelo outro no meio da frase.</li>
+    <li><strong>Critério escondido.</strong> Todo pluralismo que rejeita Moloque já tem um critério, e precisa mostrá-lo.</li>
+    <li><strong>Limite desta auditoria.</strong> Ela mede coerência com o cânon e coerência interna. Não decide se o cânon é verdadeiro, nem se o pluralismo filosófico é falso.</li>
+    <li><strong>Fontes citadas de memória.</strong> Referências patrísticas e de 2 Enoque estão corretas até onde sei, mas confira a numeração antes de publicar.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>👉 Recomendação</h2>
+  <p>Largue o versículo como prova de pluralismo e fique com a versão que sobreviveu ao estresse. Ela é mais difícil de derrubar e continua generosa:</p>
+  <p class="final">A casa é uma, com muitas moradas e graus. A porta é uma, e ela se abre para mais gente do que qualquer igreja controla. O que conta na entrada é o que a pessoa fez com a luz que recebeu, e quem julga isso é o dono da casa.</p>
+  <p>Apoios: <span class="ref">Jo 14:2</span> para as moradas, <span class="ref">Jo 10:9</span> e <span class="ref">10:16</span> para a porta e as outras ovelhas, <span class="ref">Rm 2:14-16</span> e <span class="ref">Mt 25:31-46</span> para a luz recebida, <span class="ref">Ap 21:24-26</span> para os portões abertos. Um exclusivista estrito ainda vai contestar a terceira frase.</p>
+</section>
+
+<section>
+  <h2>🧭 Passo a passo</h2>
+  <ol>
+    <li>Leia <span class="ref">Jo 13:33</span> até <span class="ref">14:23</span> de uma vez. Marque onde aparecem "casa", "morada" e "caminho".</li>
+    <li>Escreva sua tese em três frases separadas: quantos lugares há, quem entra, por meio de quem.</li>
+    <li>Para cada frase, anote um texto a favor e um contra, usando a tabela da rodada 2.</li>
+    <li>Responda por escrito às cinco perguntas do elenchos. Onde travar, a tese precisa de ajuste.</li>
+    <li>Escolha o cânon e o modelo (um destino ou vários) e reescreva a tese em uma frase só.</li>
+    <li>Se a frase final ainda precisar de <span class="ref">Jo 14:2</span> como prova de pluralismo, volte ao passo 1.</li>
+  </ol>
+</section>
+
+<footer>Auditoria em três rodadas: exegese do texto, defesa máxima da tese, teste lógico da síntese. Traduções bíblicas parafraseadas a partir das versões correntes em português.</footer>
+
+</main>
+</body>
+</html>
